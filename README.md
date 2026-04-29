@@ -1,6 +1,6 @@
 # network-traffic-analysis-wireshark
 
-# SOC Incident Detection & Response Using SIEM (Splunk)
+# SOC network traffic anlysis Using wireshark
 
 ## Overview
 This project demonstrates a simulated Security Operations Center (SOC) workflow focused on detecting,
